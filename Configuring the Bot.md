@@ -41,4 +41,35 @@ One feature of Ah Counter is it's abilit to detect people saying "sleep" and rea
 ```
 
 ## The Word Count File
-coming soon
+The other main way to configure the bot is to add to the word count file, named `counters.json`. Note that all the same rules apply for the development mode file `devcounters.json`.
+
+On first run, this file will be automatically created and will count the word "Ah" be default. Fortunately it's easy to add new words. It is recommended that you let the bot count a single "Ah" so that the file is saved to, as the bot's code will reformat the file and make it nicer to read. Once that's done, the file will look like the example below.
+
+```json
+#counters.json (do not include this)
+{
+    "Ah": {
+        "regex": "ah",
+        "display": "Ah",
+        "count": 1
+    }
+}
+```
+
+The easiest way to add a new word is to copy and paste this entry and then change the values. The value at the top can be anything, it's just used for you to identify the word. The "display" value is the value used in the `$count` message on the Discord side of things. "regex" is the string that you want to be used to try and identify your word. Case doesn't matter here as the code ignores it. Most of the time this can just be the word, but if that doesn't work you might need some knowledge of regex to fix it. If you, for example, wanted to count the word GitHub, it would look something like this:
+
+```json
+#counters.json 
+{
+    "Ah": {
+        "regex": "ah",
+        "display": "Ah",
+        "count": 1
+    },
+    "GitHub": {
+        "regex": "github",
+        "display": "GitHub",
+        "count": 0
+    }
+}
+```
