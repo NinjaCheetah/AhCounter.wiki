@@ -15,6 +15,6 @@ This is the basic command that handles adding new words to your server's table. 
 This is the basic command that handles removing words from your server's table. All you need to supply is the word that you want to remove. If you're unsure what the word is, run `$count` first, as those words are what you need to enter to remove them.
 
 ### /set_milestone_channel
-**Usage:** `/set_milestone_channel <channel ID or 0>`
+**Usage:** `/set_milestone_channel <channel ID, 0 or 1>`
 
-This is the command that sets the channel where milestone messages will be sent. You must enter a valid Discord channel ID, or 0. Setting this value to 0 completely disables milestone messages.
+This is the command that sets the channel where milestone messages will be sent. You must enter a valid Discord channel ID, 0 or 1. Setting this value to 0 completely disables milestone messages. Setting this value to 1 will make the bot send milestone messages to the channel that the milestone was triggered from.
