@@ -4,6 +4,9 @@ To get the bot running, you'll first need to set up the main config files. The f
 ### Milestones
 Milestone channels are now part of the database and are set on a per-server basis. See [this page](https://github.com/NinjaCheetah/AhCounter/wiki/Configuring-the-Bot-(For-your-server)) for information on how to configure it in your server.
 
+### Invite Link
+If you would like a have a public invite link for your bot available (which you can see using `$invite`), fill in the `INVITE` value in `config.json`. This link should be created with the `bot` and `applications.commands` scopes on the Discord Developer Portal.
+
 ### Sleep Users
 One feature of Ah Counter is it's abilit to detect people saying "sleep" and react with "🧢". (Its meant for people who aren't actually sleeping, the joke is that the bot thinks they're lying.) An example value is already provided in the example config file. Here's how you'd fill that out:
 
